@@ -16,20 +16,20 @@ type AccountState struct {
 
 // Position is a single open perpetual position with derived fields computed.
 type Position struct {
-	Asset             string  `json:"asset"`
-	Direction         string  `json:"direction"`
-	Size              float64 `json:"size"`
-	EntryPrice        float64 `json:"entry_price"`
-	PositionValueUSD  float64 `json:"position_value_usd"`
-	UnrealizedPnLUSD  float64 `json:"unrealized_pnl_usd"`
-	UnrealizedPnLPct  float64 `json:"unrealized_pnl_pct"`
-	LeverageType      string  `json:"leverage_type"`
-	LeverageValue     int     `json:"leverage_value"`
-	LiquidationPrice  float64 `json:"liquidation_price"`
+	Asset              string  `json:"asset"`
+	Direction          string  `json:"direction"`
+	Size               float64 `json:"size"`
+	EntryPrice         float64 `json:"entry_price"`
+	PositionValueUSD   float64 `json:"position_value_usd"`
+	UnrealizedPnLUSD   float64 `json:"unrealized_pnl_usd"`
+	UnrealizedPnLPct   float64 `json:"unrealized_pnl_pct"`
+	LeverageType       string  `json:"leverage_type"`
+	LeverageValue      int     `json:"leverage_value"`
+	LiquidationPrice   float64 `json:"liquidation_price"`
 	LiquidationDistPct float64 `json:"liquidation_distance_pct"`
-	MarginUsedUSD     float64 `json:"margin_used_usd"`
-	MaxLeverage       int     `json:"max_leverage,omitempty"`
-	FundingPaidTotal  float64 `json:"funding_paid_total_usd,omitempty"`
+	MarginUsedUSD      float64 `json:"margin_used_usd"`
+	MaxLeverage        int     `json:"max_leverage,omitempty"`
+	FundingPaidTotal   float64 `json:"funding_paid_total_usd,omitempty"`
 }
 
 // OpenOrder is a normalized pending limit order.
@@ -46,14 +46,14 @@ type OpenOrder struct {
 
 // Fill is a normalized executed trade.
 type Fill struct {
-	Asset      string    `json:"asset"`
-	Side       string    `json:"side"`
-	Direction  string    `json:"direction"`
-	Size       float64   `json:"size"`
-	Price      float64   `json:"price"`
-	NotionalUSD float64  `json:"notional_usd"`
-	ClosedPnL  float64   `json:"closed_pnl_usd"`
-	Crossed    bool      `json:"crossed"`
-	Hash       string    `json:"tx_hash"`
-	ExecutedAt time.Time `json:"executed_at"`
+	Asset       string    `json:"asset"`
+	Side        string    `json:"side"`
+	Direction   string    `json:"direction"`
+	Size        float64   `json:"size"`
+	Price       float64   `json:"price"`
+	NotionalUSD float64   `json:"notional_usd"`
+	ClosedPnL   float64   `json:"closed_pnl_usd"`
+	Crossed     bool      `json:"crossed"`
+	Hash        string    `json:"tx_hash"`
+	ExecutedAt  time.Time `json:"executed_at"`
 }
