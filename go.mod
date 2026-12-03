@@ -2,6 +2,8 @@ module github.com/teslashibe/hyperliquid-go
 
 go 1.25.3
 
+toolchain go1.26.11
+
 require (
 	github.com/sonirico/go-hyperliquid v0.36.0
 	github.com/teslashibe/mcptool v0.1.1
